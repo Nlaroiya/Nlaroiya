@@ -1,0 +1,110 @@
+{
+  "user": "Nlaroiya",
+  "readme": "README.md",
+  "out": "assets/swarm",
+  "layout": {
+    "style": "markdown",
+    "portraitWidth": "50%",
+    "columnWidth": "44%",
+    "stagger": 0.12,
+    "table": true
+  },
+  "cursors": {
+    "Claude": "#d97757",
+    "ElevenLabs": "#a78bfa",
+    "Figma": "#a259ff",
+    "Vercel": "#8b949e",
+    "Lovable": "#ff5c8a",
+    "Gemini": "#4285f4",
+    "GitHub": "#3fb950",
+    "Tiger Data": "#f5a623",
+    "Vultr": "#3d6dff",
+    "Canva": "#00c4cc"
+  },
+  "portrait": {
+    "ascii": "assets/portrait.txt",
+    "title": "Nlaroiya / README.md",
+    "whoami": "Neel Laroiya / engineer, leader, actor",
+    "alt": "Neel Laroiya, rendered in ASCII",
+    "divider": false
+  },
+  "about": {
+    "file": "about.md",
+    "title": "Systems. People. Stories.",
+    "lines": [
+      "Systems Design Engineering @ UWaterloo.",
+      "From observation to execution.",
+      "ElevenLabs Campus Ambassador.",
+      "Actor on Netflix and CBC's Heartland.",
+      "Club basketball captain, intl. champion."
+    ]
+  },
+  "projects": {
+    "title": "🛠️ What I've been building",
+    "items": [
+      {
+        "icon": "🗣️",
+        "name": "LouVoice",
+        "desc": "Silent speech for ALS. BioHacks runner-up",
+        "href": "https://github.com/Nlaroiya/LouVoice-showcase"
+      },
+      {
+        "icon": "🎭",
+        "name": "Coact Rehearse",
+        "desc": "A costar AI for self-tapes",
+        "href": "https://github.com/Nlaroiya/coact-rehearse"
+      },
+      {
+        "icon": "🌐",
+        "name": "neellaroiya.com",
+        "desc": "My portfolio and projects",
+        "href": "https://neellaroiya.com"
+      },
+      {
+        "icon": "📞",
+        "name": "After-hours AI agent",
+        "desc": "24/7 patient calls for a clinic",
+        "tag": "client work"
+      }
+    ]
+  },
+  "toolkit": {
+    "title": "🧰 Toolkit",
+    "items": [
+      "Product & PRDs",
+      "Customer discovery",
+      "Claude Code",
+      "ElevenLabs",
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "Vercel",
+      "Lovable",
+      "Gemini API"
+    ]
+  },
+  "timeline": {
+    "title": "timeline / what I shipped lately",
+    "footer": "rebuilt automatically by readme-swarm",
+    "href": "https://github.com/Nlaroiya?tab=repositories",
+    "max": 8,
+    "days": 60,
+    "exclude": [
+      "Nlaroiya"
+    ],
+    "fallback": [
+      {
+        "repo": "Personal_Website_NL",
+        "message": "Add LouVoice as a featured project (runner-up, BioHacks 2026)"
+      },
+      {
+        "repo": "Personal_Website_NL",
+        "message": "LouVoice: add Devpost link"
+      },
+      {
+        "repo": "LouVoice-showcase",
+        "message": "Add files via upload"
+      }
+    ]
+  }
+}
